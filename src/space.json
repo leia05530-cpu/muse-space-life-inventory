@@ -1,0 +1,8 @@
+{
+  "description": "辅食营养冷冻库存、商品比价、冰箱食材、衣服管理、食谱本。",
+  "entry": "client/dist/index.html",
+  "name": "生活库存合集",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "life-inventory"
+}

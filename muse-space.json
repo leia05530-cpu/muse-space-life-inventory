@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "生活库存合集",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "库存",
+    "冰箱",
+    "食谱"
+  ],
+  "summary": "辅食、冰箱、比价、衣服与食谱库存一处管",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
